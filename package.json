@@ -20,7 +20,7 @@
     "@romger/react-modal-dialog": "1.0.1",
     "@types/react": "16.9.5",
     "classnames": ">=2.2.5",
-    "jodit": "3.4.14",
+    "jodit": "4.13.6",
     "react": "16.8.6",
     "react-dom": "16.8.6"
   },
